@@ -139,7 +139,9 @@ class SearchCriteriaBuilder extends MagentoSearchCriteriaBuilder
      */
     protected function addEntityIdSort(SearchCriteriaInterface $searchCriteria, array $args): void
     {
-        $sortOrder = !empty($args['sort']) ? reset($args['sort']) : SortOrder::SORT_DESC;
+        $sort = $args['sort'] ?? [];
+        // products that share a position go newest first, as in core
+        $sortOrder = $sort && !isset($sort['position']) ? reset($sort) : SortOrder::SORT_DESC;
         $sortOrderArray = $searchCriteria->getSortOrders();
         $sortOrderArray[] = $this->sortOrderBuilder
             ->setField('_id')

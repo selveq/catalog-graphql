@@ -2,7 +2,7 @@
     "name": "selveq/catalog-graphql",
     "description": "Magento 2 Catalog GraphQl extension for ScandiPWA theme",
     "type": "magento2-module",
-    "version": "4.0.1",
+    "version": "4.0.2",
     "license": [
         "OSL-3.0"
     ],

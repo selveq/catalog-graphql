@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.0.2
+
+- Products that share a position show newest first when the sort is sent by `position`, as in Magento core. 4.0.1 made that sort apply and turned the order of such products around.
+
 ## 4.0.1
 
 - A product sort sent as a GraphQL variable applies under any variable name. Magento 2.4.9 keeps it only when the variable is named `sort`, so the storefront, which sends `sort_1`, always got the default order.
