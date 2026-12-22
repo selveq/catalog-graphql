@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.0.1
+
+- A product sort sent as a GraphQL variable applies under any variable name. Magento 2.4.9 keeps it only when the variable is named `sort`, so the storefront, which sends `sort_1`, always got the default order.
+- A products query with a `search` text ignores a sort by `position` and keeps the relevance order, however the sort is sent. The storefront sends `position` with every plain search.
+
 ## 4.0.0
 
 Forked from `scandipwa/catalog-graphql` 3.4.0. Module name and namespace are unchanged, and the package replaces `scandipwa/catalog-graphql` at every version, so it installs as a drop-in replacement.

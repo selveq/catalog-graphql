@@ -30,6 +30,9 @@
             disabled="false" />
     </type>
 
+    <preference for="Magento\CatalogGraphQl\Plugin\ProductAttributeSortInput"
+        type="ScandiPWA\CatalogGraphQl\Plugin\ProductAttributeSortInput" />
+
     <type name="Magento\GraphQl\Model\Query\ContextFactory">
         <arguments>
             <argument name="contextParametersProcessors" xsi:type="array">
